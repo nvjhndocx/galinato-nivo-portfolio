@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal portfolio website built with HTML, CSS, JavaScript and JSON.">
+  <title>Portfolio</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" id="brand" href="#home"></a>
+    <nav id="site-nav" aria-label="Main navigation"><ul id="nav-list"></ul></nav>
+    <button id="theme-toggle" class="icon-btn" type="button">Dark mode</button>
+    <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  </header>
+
+  <div id="status" role="status" aria-live="polite">
+    <span class="spinner" aria-hidden="true"></span>
+    <p>Loading portfolio…</p>
+  </div>
+
+  <main id="main" hidden>
+    <section id="home" class="hero" aria-labelledby="hero-name">
+      <div id="hero-content" class="hero-grid"></div>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title" data-title="about"></h2>
+      <div id="about-content"></div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title" data-title="skills"></h2>
+      <div id="skills-list" class="grid"></div>
+    </section>
+
+    <section id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title" data-title="experience"></h2>
+      <ol id="experience-list" class="timeline"></ol>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title" data-title="projects"></h2>
+      <div id="project-filters" class="filters" role="group" aria-label="Filter projects by category"></div>
+      <div id="project-list" class="grid"></div>
+      <div id="gallery" hidden>
+        <h3 id="gallery-title"></h3>
+        <ul id="gallery-list" class="gallery-grid"></ul>
+      </div>
+    </section>
+
+    <section id="education" aria-labelledby="education-title">
+      <h2 id="education-title" data-title="education"></h2>
+      <div id="education-list" class="grid"></div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" data-title="contact"></h2>
+      <div id="contact-content"></div>
+      <ul id="social-list" class="social"></ul>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer"></footer>
+
+  <dialog id="gallery-dialog" aria-label="Image preview">
+    <img id="gallery-dialog-img" src="data:," alt="">
+    <button id="gallery-close" class="icon-btn" type="button">Close</button>
+  </dialog>
+
+  <button id="to-top" class="icon-btn to-top" type="button" hidden>Back to top</button>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
