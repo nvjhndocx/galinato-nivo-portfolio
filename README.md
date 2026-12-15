@@ -1,6 +1,7 @@
 # JSON-Driven Personal Portfolio Website
 
 **Author:** Nivo Jhone Galinato
+
 **Course:** IT 110 – Final Project
 
 ## Description
@@ -37,6 +38,7 @@ Open data/portfolio.json, add a new object to the projects array with title, des
 
 ## Screenshots
 Desktop view: screenshots/desktop.png
+
 Mobile view: screenshots/mobile.jpg
 
 ## Acknowledgments
