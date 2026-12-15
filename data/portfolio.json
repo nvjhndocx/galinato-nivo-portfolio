@@ -1,0 +1,168 @@
+{
+  "personalInfo": {
+    "name": "Nivo Jhone Galinato",
+    "shortName": "John",
+    "title": "BSIT Student & Aspiring Web Developer",
+    "tagline": "I build simple, working websites and keep learning one project at a time.",
+    "profileImage": "images/profile.jpg",
+    "profileImageAlt": "Portrait of Nivo Jhone Galinato",
+    "cta": { "text": "See my projects", "link": "#projects" },
+    "email": "nivojhonegalinato@gmail.com",
+    "location": "Island Garden City of Samal, Davao del Norte, Philippines"
+  },
+  "navigation": [
+    { "id": "about", "label": "About" },
+    { "id": "skills", "label": "Skills" },
+    { "id": "experience", "label": "Experience" },
+    { "id": "projects", "label": "Projects" },
+    { "id": "education", "label": "Education" },
+    { "id": "contact", "label": "Contact" }
+  ],
+  "sectionTitles": {
+    "about": "About Me",
+    "skills": "Skills",
+    "experience": "Work Experience",
+    "projects": "Projects",
+    "education": "Education & Courses",
+    "contact": "Contact"
+  },
+  "about": {
+    "intro": "I'm John, a Bachelor of Science in Information Technology student at Caraga State University. I study while working, and I like turning ideas into websites that actually run.",
+    "details": [
+      {
+        "heading": "Background",
+        "text": "My work so far has been customer-facing: sales and service roles, plus hands-on fiber installation. I now work in a call center environment while finishing my degree."
+      },
+      {
+        "heading": "Interests",
+        "items": ["Web development", "Computer hardware and troubleshooting", "Video games"]
+      },
+      {
+        "heading": "Goals",
+        "text": "Graduate in 2029, build a career in IT, and grow from front-end web development toward full-stack work."
+      }
+    ]
+  },
+  "skills": [
+    {
+      "category": "Web Development",
+      "items": ["HTML5", "CSS3", "JavaScript (fundamentals)", "JSON", "Git and GitHub"]
+    },
+    {
+      "category": "Technical Support",
+      "items": ["Computer hardware basics", "Fiber installation", "Troubleshooting"]
+    },
+    {
+      "category": "Professional",
+      "items": ["Customer service", "Sales and advising", "English and Filipino communication", "Working while studying"]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Project Advisor / Sales Representative",
+      "company": "ANGI",
+      "location": "Davao City",
+      "period": "Sep 2023 – Dec 2024",
+      "description": "Advised customers and handled sales for the company's projects."
+    },
+    {
+      "role": "Fiber Technician / Installer",
+      "company": "Xfiniti",
+      "location": "Samal City",
+      "period": "Mar 2022 – Aug 2022",
+      "description": "Installed and set up fiber internet connections for customers."
+    },
+    {
+      "role": "Service Crew",
+      "company": "Jollibee",
+      "location": "Butuan City",
+      "period": "Mar 2021 – May 2022",
+      "description": "Served customers in a fast-paced restaurant team."
+    }
+  ],
+  "projects": [
+    {
+      "title": "JSON-Driven Portfolio Website",
+      "description": "This website. All of its content lives in one JSON file, and JavaScript fetches it and builds every section on the page.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Cover card for the JSON-driven portfolio website project",
+      "technologies": ["HTML5", "CSS3", "JavaScript", "JSON", "GitHub Pages"],
+      "link": "https://github.com/nvjhndocx/eportfolio",
+      "linkLabel": "View on GitHub",
+      "category": "Web"
+    },
+   {
+      "title": "Tiny House Concept Floor Plans",
+      "description": "Concept floor plans for a 2-bedroom, 1-bathroom tiny house with a kitchen, dining area, living area and carport, shown as a top-down plan and a 3D cutaway view. Created with AI assistance (Claude) as a design exercise.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Top-down concept floor plan of a tiny house with a carport",
+      "technologies": ["Space planning", "Concept design", "AI-assisted drawing"],
+      "link": "images/floorplan1.jpg",
+      "linkLabel": "View the floor plan",
+      "category": "Design"
+    },
+    {
+      "title": "Intro to HTML and CSS Course Exercises",
+      "description": "Practice pages and exercises completed while finishing the Sololearn Introduction to HTML and Introduction to CSS courses.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Cover card for the HTML and CSS course exercises",
+      "technologies": ["HTML5", "CSS3"],
+      "link": "https://www.sololearn.com/",
+      "linkLabel": "View the course platform",
+      "category": "Course"
+    }
+  ],
+  "galleryTitles": {
+    "Web": "Website screenshots",
+    "Design": "Floor plan concepts",
+    "Course": "Course certificates"
+  },
+  "gallery": [
+    { "title": "Home section (desktop)", "image": "images/web1.png", "imageAlt": "Desktop screenshot of the portfolio home section", "category": "Web" },
+    { "title": "Projects section (desktop)", "image": "images/web2.png", "imageAlt": "Desktop screenshot of the portfolio projects section", "category": "Web" },
+    { "title": "Mobile view", "image": "images/web3.jpg", "imageAlt": "Mobile screenshot of the portfolio", "category": "Web" },
+    { "title": "Top-down floor plan", "image": "images/floorplan1.jpg", "imageAlt": "Top-down concept floor plan of a tiny house with two bedrooms, one bathroom, kitchen, dining and living areas, and a carport", "category": "Design" },
+    { "title": "3D cutaway view", "image": "images/floorplan2.jpg", "imageAlt": "Isometric 3D cutaway view of the same tiny house concept", "category": "Design" },
+    { "title": "Introduction to HTML - Sololearn", "image": "images/certificate1.jpg", "imageAlt": "Sololearn certificate of completion for Introduction to HTML", "category": "Course" },
+    { "title": "Introduction to CSS - Sololearn", "image": "images/certificate2.jpg", "imageAlt": "Sololearn certificate of completion for Introduction to CSS", "category": "Course" },
+    { "title": "Introduction to Modern AI - Cisco Networking Academy", "image": "images/certificate3.jpg", "imageAlt": "Cisco Networking Academy certificate for Introduction to Modern AI", "category": "Course" },
+    { "title": "Computer Hardware Basics - Cisco Networking Academy", "image": "images/certificate4.jpg", "imageAlt": "Cisco Networking Academy certificate for Computer Hardware Basics", "category": "Course" }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University, Ampayon, Butuan City",
+      "program": "Bachelor of Science in Information Technology",
+      "period": "2025 – 2029 (expected)",
+      "description": "Currently enrolled as a working student."
+    },
+    {
+      "institution": "University of Mindanao, Peñaplata Branch, Samal",
+      "program": "Earlier college studies",
+      "period": "2019 – 2021",
+      "description": "Started college studies before moving on to the BSIT program."
+    },
+    {
+      "institution": "Cisco Networking Academy",
+      "program": "Introduction to Modern AI; Computer Hardware Basics",
+      "period": "Aug 2026 – Sep 2026",
+      "description": "Completed two online courses covering AI fundamentals and computer hardware."
+    },
+    {
+      "institution": "Sololearn",
+      "program": "Introduction to HTML; Introduction to CSS",
+      "period": "Dec 2025",
+      "description": "Completed two beginner web development courses."
+    }
+  ],
+  "contact": {
+    "intro": "Want to work together or just say hello? Email me or find me on these platforms."
+  },
+  "socialLinks": [
+    { "label": "GitHub", "url": "https://github.com/nvjhndocx" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/nivo-jhone-galinato-44581a43a/" }
+  ],
+  "footer": {
+    "siteName": "Nivo Jhone Galinato",
+    "text": "All rights reserved."
+  }
+}
